@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contato | João Victor</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body class="light-theme">
+
+  <!-- ===== CABEÇALHO / MENU DE NAVEGAÇÃO ===== -->
+  <header id="header">
+    <div class="container header-inner">
+      <div class="logo">JV<span class="dot">.</span></div>
+
+      <button class="menu-toggle" id="menuToggle" aria-label="Abrir menu">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
+      <nav id="mainNav">
+        <ul>
+          <li><a href="index.html" class="nav-link">Sobre mim</a></li>
+          <li><a href="formacao.html" class="nav-link">Formação</a></li>
+          <li><a href="portfolio.html" class="nav-link">Portfólio</a></li>
+          <li><a href="contato.html" class="nav-link active">Contato</a></li>
+        </ul>
+      </nav>
+
+      <button class="theme-toggle" id="themeToggle" title="Alternar tema">
+        <span class="icon-sun">☀️</span>
+        <span class="icon-moon">🌙</span>
+      </button>
+    </div>
+  </header>
+
+  <!-- ===== CONTEÚDO PRINCIPAL - CONTATO ===== -->
+  <main class="page-content">
+    <div class="container">
+
+      <div class="page-header">
+        <h1>Contato</h1>
+        <p>Fique à vontade para entrar em contato!</p>
+      </div>
+
+      <div class="contact-wrap">
+
+        <!-- Informações de contato -->
+        <div class="contact-info">
+          <h3>Informações</h3>
+          <ul class="info-list">
+            <li>
+              <span class="info-icon">📧</span>
+              <span>joao.victor.fernandes.rodrigues@gmail.com</span>
+            </li>
+            <li>
+              <span class="info-icon">📍</span>
+              <span>Goiânia, GO — Brasil</span>
+            </li>
+            <li>
+              <span class="info-icon">🐙</span>
+              <a href="https://github.com/joaovictor" target="_blank">https://github.com/Joaovfr123</a>
+            </li>
+            <li>
+              <span class="info-icon">💼</span>
+              <a href="https://linkedin.com/in/joaovictor" target="_blank">https://www.linkedin.com/in/jo%C3%A3o-victor-fernandes-905b96319/</a>
+            </li>
+          </ul>
+        </div>
+
+        <!-- Formulário de contato com validação em JavaScript -->
+        <div class="contact-form-wrap">
+          <h3>Envie uma mensagem</h3>
+
+          <!-- O id="contactForm" é usado pelo JavaScript para capturar o submit -->
+          <form id="contactForm" novalidate>
+
+            <!-- Campo Nome -->
+            <div class="form-group">
+              <label for="nome">Nome *</label>
+              <input
+                type="text"
+                id="nome"
+                name="nome"
+                placeholder="Seu nome completo"
+                autocomplete="off"
+              />
+              <!-- Mensagem de erro exibida pelo JS quando o campo for inválido -->
+              <span class="form-error" id="erroNome"></span>
+            </div>
+
+            <!-- Campo E-mail -->
+            <div class="form-group">
+              <label for="email">E-mail *</label>
+              <input
+                type="email"
+                id="email"
+                name="email"
+                placeholder="seu@email.com"
+                autocomplete="off"
+              />
+              <span class="form-error" id="erroEmail"></span>
+            </div>
+
+            <!-- Campo Mensagem -->
+            <div class="form-group">
+              <label for="mensagem">Mensagem *</label>
+              <textarea
+                id="mensagem"
+                name="mensagem"
+                rows="5"
+                placeholder="Escreva sua mensagem aqui..."
+              ></textarea>
+              <span class="form-error" id="erroMensagem"></span>
+            </div>
+
+            <!-- Botão de envio -->
+            <button type="submit" class="btn-primary btn-submit">Enviar mensagem</button>
+
+          </form>
+
+          <!-- Modal de confirmação (inicialmente oculto, exibido pelo JS após envio) -->
+          <div id="modalSucesso" class="modal-overlay hidden">
+            <div class="modal-box">
+              <div class="modal-icon">✅</div>
+              <h4>Mensagem enviada!</h4>
+              <p>Obrigado pelo contato. Responderei em breve.</p>
+              <button id="fecharModal" class="btn-primary">Fechar</button>
+            </div>
+          </div>
+
+        </div>
+      </div>
+
+    </div>
+  </main>
+
+  <!-- ===== RODAPÉ ===== -->
+  <footer>
+    <div class="container">
+      <p>© 2025 João Victor — Feito com HTML, CSS e JS</p>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

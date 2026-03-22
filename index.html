@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>João Victor | Portfólio</title>
+  <!-- Link para o CSS principal -->
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body class="light-theme">
+
+  <!-- ===== CABEÇALHO / MENU DE NAVEGAÇÃO ===== -->
+  <header id="header">
+    <div class="container header-inner">
+      <div class="logo">JV<span class="dot">.</span></div>
+
+      <!-- Botão hamburguer para mobile -->
+      <button class="menu-toggle" id="menuToggle" aria-label="Abrir menu">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
+      <!-- Menu de navegação principal -->
+      <nav id="mainNav">
+        <ul>
+          <li><a href="index.html" class="nav-link active">Sobre mim</a></li>
+          <li><a href="formacao.html" class="nav-link">Formação</a></li>
+          <li><a href="portfolio.html" class="nav-link">Portfólio</a></li>
+          <li><a href="contato.html" class="nav-link">Contato</a></li>
+        </ul>
+      </nav>
+
+      <!-- Botão de alternar tema claro/escuro -->
+      <button class="theme-toggle" id="themeToggle" title="Alternar tema">
+        <span class="icon-sun">☀️</span>
+        <span class="icon-moon">🌙</span>
+      </button>
+    </div>
+  </header>
+
+  <!-- ===== CONTEÚDO PRINCIPAL - SOBRE MIM ===== -->
+  <main class="page-content">
+    <div class="container">
+
+      <!-- Seção de apresentação / hero -->
+      <section class="hero">
+        <div class="hero-text">
+          <p class="hello">Olá, eu sou</p>
+          <h1>João Victor</h1>
+          <h2 class="subtitle">Estudante de Análise e Desenvolvimento de Sistemas</h2>
+          <p class="bio">
+            Tenho 24 anos, sou de Goiânia - GO e estou no 3º semestre do curso de ADS.
+            Gosto de tecnologia desde criança e decidi transformar isso em carreira.
+            Nas horas livres jogo videogame, assisto séries e gosto de cozinhar.
+          </p>
+          <a href="contato.html" class="btn-primary">Entre em contato</a>
+        </div>
+        <!-- Avatar / foto de perfil estilizada -->
+        <div class="hero-avatar">
+          <div class="avatar-circle">
+            <span>JV</span>
+          </div>
+        </div>
+      </section>
+
+      <!-- Seção de hobbies e interesses -->
+      <section class="interests">
+        <h3>Interesses &amp; Hobbies</h3>
+        <div class="cards-grid">
+
+          <!-- Cada card representa um interesse -->
+          <div class="card">
+            <div class="card-icon">🎮</div>
+            <h4>Games</h4>
+            <p>Jogos de estratégia e RPG, atualmente jogando Baldur's Gate 3.</p>
+          </div>
+
+          <div class="card">
+            <div class="card-icon">💻</div>
+            <h4>Programação</h4>
+            <p>Aprendendo desenvolvimento web e explorando Python nas horas livres.</p>
+          </div>
+
+          <div class="card">
+            <div class="card-icon">🎬</div>
+            <h4>Séries &amp; Cinema</h4>
+            <p>Fã de ficção científica e comédias. Recomendo Suits e The Office.</p>
+          </div>
+
+          <div class="card">
+            <div class="card-icon">🍳</div>
+            <h4>Culinária</h4>
+            <p>Gosto de experimentar receitas novas, especialmente massas e grelhados.</p>
+          </div>
+
+        </div>
+      </section>
+
+    </div>
+  </main>
+
+  <!-- ===== RODAPÉ ===== -->
+  <footer>
+    <div class="container">
+      <p>© 2025 João Victor — Feito com HTML, CSS e JS</p>
+    </div>
+  </footer>
+
+  <!-- Link para o JavaScript principal -->
+  <script src="js/main.js"></script>
+</body>
+</html>
